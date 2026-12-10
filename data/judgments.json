@@ -8125,7 +8125,7 @@
     "longSummary": "Bakgrund:\nAnläggningen bestod av 200 paneler, cirka 90 kW och cirka 0,184 hektar på inägomark inom riksintresset Skyttmon-Ammerån. MÖD hade tidigare i P 5094-23 bedömt att den var ett byggnadsverk men inte bygglovspliktig.\n\nBedömning:\nRiksantikvarieämbetet och Jamtli ansåg att riksintresset påtagligt skadades. MÖD fann att anläggningen stod i kontrast till miljön men upptog begränsad yta, var underordnad byggnaderna i höjd och delvis dold av vegetation. Utsikten från en grannfastighet påverkades påtagligt men fanns kvar åt andra håll.\n\nDom:\nTillsynsärendet fick avslutas utan åtgärd. Ett tekniskt råd var skiljaktigt och ansåg att påverkan på en grannfastighet var en betydande olägenhet.",
     "primaryTags": ["Kulturmiljö", "Betydande olägenhet", "Tillsyn"],
     "secondaryTags": ["Riksintresse", "Utsikt", "Bygglovsplikt", "Varsamhetskrav"],
-    "central": true,
+    "central": false,
     "relevance": "Mycket relevant",
     "internalComment": "Viktigt MÖD-avgörande om tillsyn av en bygglovsbefriad solcellsanläggning. Domen visar att konstaterad negativ påverkan på ett riksintresse för kulturmiljövård inte automatiskt motiverar ingripande. Den skiljaktiga meningen visar att bedömningen var nära. Läs tillsammans med P 5094-23 om samma anläggnings bygglovsplikt."
   },
@@ -8154,7 +8154,7 @@
     "longSummary": "Bakgrund:\nMPD hade beviljat tillstånd för en solpark om högst 34 hektar, ett batterilager om högst 25 MW och cirka 27,8 GWh årlig produktion. Marken användes huvudsakligen för spannmålsodling och hade markklass 7.\n\nBedömning:\nFyra alternativ hade utretts inom 8,5 kilometer från anslutningspunkten Haverdal, varav tre på jordbruksmark. Domstolen ansåg att behovet av el i elområde 4 inte uteslöt placering längre bort eller vid annan anslutningspunkt. Varken bolaget eller länsstyrelsen hade tillräckligt beskrivit markens betydelse för livsmedelsproduktionen.\n\nDom:\nTillståndet upphävdes och ansökan avslogs. Övriga frågor om tillståndstid, fågelliv, markavvattning och kulturmiljö prövades inte.",
     "primaryTags": ["Jordbruksmark", "Lokaliseringsutredning"],
     "secondaryTags": ["Batterilager", "Solpark"],
-    "central": true,
+    "central": false,
     "relevance": "Mycket relevant",
     "internalComment": "Viktigt negativt MMD-avgörande om större solparker på jordbruksmark och en relevant kontrast till M 5655-25. Domen understryker att lokaliseringsutredningen bör omfatta fler än en anslutningspunkt. Underlaget behöver också konkret beskriva jordbruksmarkens brukningsvärde och egenskaper samt dess betydelse för regional och nationell livsmedelsproduktion. Regionalt elbehov, markåtkomst och möjlighet till bete eller slåtter var inte tillräckliga i detta fall."
   },
@@ -8183,7 +8183,7 @@
     "longSummary": "Bakgrund:\nProjektområdet var cirka 125 hektar med cirka 112 hektar möjliga panelytor, cirka 110 MW effekt och cirka 110 GWh årlig produktion. MPD hade meddelat 35 års tillstånd och krävt 180 000 kronor per installerad MW i säkerhet.\n\nBedömning:\nDomstolen godtog 50 år från laga kraft och sänkte säkerheten till 121 700 kronor per installerad MW. Stegvis säkerhet avslogs eftersom hela parken kunde byggas i en etapp. Bullergränserna behölls men kravet på återkommande mätning togs bort.\n\nDom:\nBolaget fick i huvudsak bifall. Kontroll av buller ska ske på tillsynsmyndighetens begäran.",
     "primaryTags": ["Tillståndstid", "Ekonomisk säkerhet"],
     "secondaryTags": ["Solpark", "Buller"],
-    "central": true,
+    "central": false,
     "relevance": "Mycket relevant",
     "internalComment": "Positivt MMD-avgörande om villkor för en mycket stor solpark. Domen ger stöd för 50 års tillståndstid från laga kraft och en ekonomisk säkerhet om 121 700 kronor per installerad MW. Stegvis säkerhet bör kopplas till en faktisk etappvis utbyggnad; annars ska hela säkerheten ställas innan tillståndet tas i anspråk. Användbar även för proportionerliga bullervillkor."
   },
